@@ -195,6 +195,12 @@ This project served as my practical introduction to backend data integration usi
   <ul style="text-align: right; list-style-position: inside;">
     <li><strong>TCS Group Certified Communication Skill</strong> Organized by TATA Group</li>
   </ul>
+   <ul style="text-align: right; list-style-position: inside;">
+    <li><strong>Automotive Future & Mobility Sumbit</strong> Organized by Central Institute of Road Transport</li>
+  </ul>
+  <ul style="text-align: right; list-style-position: inside;">
+    <li><strong>Google Cloud Learn with Communities Completion </strong> Organized by Google Cloud × GeeksforGeeks Org</li>
+  </ul>
 </div>
 
 <h2> <img src="https://cdn-icons-png.flaticon.com/128/25/25231.png" alt="Connect icon" width="20"> Connect with me </h2>
