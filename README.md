@@ -129,6 +129,20 @@ This project served as my practical introduction to backend data integration usi
       
   
   </tr>
+
+   <tr>
+    <td style="padding: 12px; border: 1px solid #ddd; text-align: left; vertical-align: top;"><img src="https://github.com/user-attachments/assets/1d7ecd6d-0a13-4abe-999f-808ee5e12c3e" alt="train" width="20" align="center"><br><strong style="font-family: monospace; text-align: center;">
+    <a href="https://github.com/anuraj-sah/C_mini-project">Bank Management System</a></strong>
+    </td>
+    <td style="padding: 12px; border: 1px solid #ddd; text-align: left; vertical-align: top;">
+    This is a command-line application built with <strong>C</strong> and <strong>Binary File Handling</strong> that simulates a core banking system.<br>
+      It handles essential administrative operations, allowing authenticated admins to create customer accounts, process deposits and fund transfers, check balances, and delete records securely.<br>
+      This project served as my practical application of structured programming using <code>struct</code>, pointers, and in-place file I/O (<code>fseek</code>, <code>fread</code>, <code>fwrite</code>), successfully bridging fundamental C logic with persistent data management.
+</td>
+    <td style="padding: 12px; border: 1px solid #ddd; text-align: left; vertical-align: top;">
+      <img src="https://github.com/user-attachments/assets/ec471c5c-a65f-4495-810a-50f185ee7665" alt="C" width="30"/>
+     
+  </tr>
 </table>
 
 <br>
@@ -203,6 +217,7 @@ This project served as my practical introduction to backend data integration usi
     <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/leetcode/leetcode-original.svg" alt="github" width="35"/>
     
   </a>
+  
 </p>
 
 <br>
