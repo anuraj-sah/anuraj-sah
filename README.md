@@ -20,7 +20,7 @@
 
 
   <p style="font-size: 17px; max-width: 800px; line-height: 1.6; text-align: justify;">
-    Hello! I am <strong>Anuraj Sah</strong>, proudly hailing from Pune, Maharashtra. My journey in technology began early—I deliberately chose to complete my 12th grade with a focus on Computer Science simply because I have a deep, driving passion for it. Currently, I am studying at <strong>DPGU</strong>, actively honing my skills and preparing myself for a successful future as an engineer. I am highly driven by my long-term vision: I want to see myself reaching a higher position where I can achieve true perfection in my craft, and ultimately feel the absolute freedom that comes with technical mastery.
+    Hello! I am <strong>Anuraj Suresh Sah</strong>, proudly hailing from Pune, Maharashtra. My journey in technology began early—I deliberately chose to complete my 12th grade with a focus on Computer Science simply because I have a deep, driving passion for it. Currently, I am studying at <strong>DPGU</strong>, actively honing my skills and preparing myself for a successful future as an engineer. I am highly driven by my long-term vision: I want to see myself reaching a higher position where I can achieve true perfection in my craft, and ultimately feel the absolute freedom that comes with technical mastery.
   </p>
 
 
